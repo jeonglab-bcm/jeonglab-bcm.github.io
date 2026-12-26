@@ -52,7 +52,7 @@
         <section class="news-section">
           <h2 class="news-heading">📰 News</h2>
           <ul class="news-list">
-            {{ range .Site.Data.news }}
+            {{ range hugo.Data.news }}
               <li>
                 <span class="news-date"><strong>{{ .date }}</strong></span>
                 <span class="news-text">

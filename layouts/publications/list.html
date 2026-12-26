@@ -10,7 +10,7 @@
         <!-- Publications List -->
         <div class="publications-list" id="pubsContainer">
           {{/* Get all years */}}
-          {{ $data := .Site.Data.publications }}
+          {{ $data := hugo.Data.publications }}
           {{ $allYears := slice }}
           {{ range $data }}
             {{ if .year }}
